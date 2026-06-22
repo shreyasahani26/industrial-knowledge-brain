@@ -1,0 +1,8 @@
+streamlit
+pymupdf
+networkx
+matplotlib
+pandas
+pillow
+scipy
+openai
